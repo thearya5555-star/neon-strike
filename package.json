@@ -1,6 +1,9 @@
 {
   "name": "neon-strike",
   "version": "1.0.0",
+  "private": true,
+  "description": "NEON STRIKE - original multiplayer survival adventure by ARYA INTERACTIVE",
+  "main": "server.js",
   "scripts": {
     "start": "node server.js"
   },
