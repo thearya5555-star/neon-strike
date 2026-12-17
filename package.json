@@ -1,14 +1,9 @@
 {
-  "name": "neon-strike",
+  "name": "neon-strike-ar",
   "version": "1.0.0",
   "private": true,
-  "description": "NEON STRIKE - original multiplayer survival adventure by ARYA INTERACTIVE",
+  "description": "NEON STRIKE - original online island survival adventure by ARYA INTERACTIVE",
   "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  },
-  "dependencies": {
-    "express": "^4.21.2",
-    "socket.io": "^4.8.1"
-  }
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
 }
